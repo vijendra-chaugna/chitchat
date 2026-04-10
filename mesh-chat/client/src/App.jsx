@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef, useCallback } from "react";
 
-const API_URL = "http://localhost:3001";
-const WS_URL = "ws://localhost:3001/ws";
+const API_URL = "https://chitchat-4p34.vercel.app/";
+const WS_URL = "ws:https://chitchat-4p34.vercel.app/ws";
 
 async function api(path, opts = {}) {
   const tokens = JSON.parse(localStorage.getItem("tokens") || "{}");
