@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef, useCallback } from "react";
 
-const API_URL = "https://chitchat-4p34.vercel.app/";
-const WS_URL = "ws:https://chitchat-4p34.vercel.app/ws";
+const API_URL = "https://chitchat-api-pyox.onrender.com";
+const WS_URL = "wss://chitchat-api-pyox.onrender.com/ws";
 
 async function api(path, opts = {}) {
   const tokens = JSON.parse(localStorage.getItem("tokens") || "{}");
